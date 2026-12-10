@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Status Tracker for Prompt with my Knowledge</title>
+<style>
+  :root {
+    --bg: #f7f6f3; --panel: #ffffff; --fg: #1d1d1b; --muted: #6b6a66; --line: #e4e2dc;
+    --ok: #1f7a4d; --warn: #b26b00; --bad: #c0392b; --track: #ecebe6;
+    --serif: Georgia, "Times New Roman", serif;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #161614; --panel: #201f1c; --fg: #eceae4; --muted: #a09e97; --line: #34322d;
+            --ok: #4cc38a; --warn: #e0a23a; --bad: #ef6b5b; --track: #2c2b27; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 15px/1.5 var(--sans); }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 28px 20px 48px; display: flex; flex-direction: column; gap: 24px; }
+  h1 { font: 400 30px/1.2 var(--serif); margin: 0; }
+  h2 { font-size: 17px; font-weight: 600; margin: 0 0 10px; }
+  .sub, .note { color: var(--muted); }
+  .note { font-size: 13px; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 18px; }
+  .banner { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+  .label { color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: .05em; }
+  .badge { display: inline-block; margin-top: 8px; padding: 6px 14px; border-radius: 999px; font-weight: 600; border: 1px solid var(--line); }
+  .badge.trade { color: var(--ok); border-color: var(--ok); background: color-mix(in srgb, var(--ok) 14%, transparent); }
+  .badge.notrade { color: var(--bad); border-color: var(--bad); background: color-mix(in srgb, var(--bad) 14%, transparent); }
+  .score { font: 400 46px/1.1 var(--serif); font-variant-numeric: tabular-nums; }
+  .levels { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 6px; font-variant-numeric: tabular-nums; }
+  .levels b { display: block; font-size: 18px; }
+  .warnbox { border-left: 3px solid var(--warn); background: color-mix(in srgb, var(--warn) 10%, transparent); padding: 10px 14px; border-radius: 8px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 12px; }
+  .ind { display: flex; flex-direction: column; gap: 6px; }
+  .ind-top { display: flex; justify-content: space-between; gap: 8px; align-items: baseline; }
+  .ind-top span:first-child { font-weight: 600; }
+  .pts { font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .meter { height: 4px; background: var(--track); border-radius: 2px; overflow: hidden; }
+  .meter i { display: block; height: 100%; }
+  .reading { color: var(--muted); font-size: 13px; }
+  .tag { font-size: 13px; font-weight: 600; }
+  .bull { color: var(--ok); } .neu { color: var(--warn); } .bear { color: var(--bad); }
+  .tablewrap { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+  th, td { padding: 7px 9px; border-bottom: 1px solid var(--line); text-align: right; white-space: nowrap; }
+  th { color: var(--muted); font-size: 12px; font-weight: 600; }
+  th:first-child, td:first-child, .l { text-align: left; }
+  .pos { color: var(--ok); } .neg { color: var(--bad); }
+  .picks { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; }
+  .pick-name { font-size: 18px; font-weight: 600; }
+  dl { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; margin: 10px 0; font-variant-numeric: tabular-nums; }
+  dt { color: var(--muted); } dd { margin: 0; text-align: right; }
+  .empty { color: var(--muted); }
+  .error { color: var(--bad); }
+  details { margin-top: 6px; } summary { cursor: pointer; color: var(--muted); font-size: 13px; }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header>
+    <h1>Status Tracker for Prompt with my Knowledge</h1>
+    <p class="note">NIFTY 100 Daily Trade Gate</p>
+    <p class="sub" id="takeaway">Loading…</p>
+  </header>
+
+  <section class="card banner">
+    <div>
+      <div class="label">Decision</div>
+      <span class="badge" id="verdict">—</span>
+      <div class="note" style="margin-top:8px">Session: <span id="date">—</span></div>
+    </div>
+    <div>
+      <div class="label">Conviction score</div>
+      <div class="score"><span id="score">—</span><span class="note"> / 100 · gate at 65</span></div>
+    </div>
+    <div>
+      <div class="label">Nifty 50 key levels</div>
+      <div class="levels">
+        <div><span class="note">Put support</span><b id="sup">—</b></div>
+        <div><span class="note">Call resistance</span><b id="res">—</b></div>
+        <div><span class="note">20-DMA</span><b id="dma20">—</b></div>
+      </div>
+    </div>
+  </section>
+
+  <p id="why"></p>
+  <div class="warnbox" id="eventbox" hidden><b>Event risk: </b><span id="event"></span></div>
+
+  <section>
+    <h2>Indicator scorecard</h2>
+    <div class="grid" id="indicators"></div>
+  </section>
+
+  <section>
+    <h2>Sector strength vs Nifty 50</h2>
+    <p class="note">Relative performance in percentage points. Filled on tradeable days only.</p>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Sector</th><th>1D</th><th>1W</th><th>1M</th><th>1Y</th><th>Breadth</th><th class="l">Phase</th><th class="l">Pick</th></tr></thead>
+      <tbody id="sectors"></tbody>
+    </table></div>
+  </section>
+
+  <section>
+    <h2>NIFTY 100 trade cards</h2>
+    <div class="picks" id="picks"></div>
+  </section>
+
+  <section>
+    <h2>Daily status history</h2>
+    <p class="note">One row per session, newest first. Indicator columns show points earned.</p>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Date</th><th>Score</th><th class="l">Verdict</th><th>Nifty</th><th>Struct /20</th><th>VIX /15</th><th>FII /25</th><th>A-D /8</th><th>PCR /6</th><th>MMI /6</th><th>Crude /6</th><th>DXY /8</th><th>Events /6</th><th>Picks</th><th class="l">Key reason</th></tr></thead>
+      <tbody id="history"></tbody>
+    </table></div>
+  </section>
+
+  <section>
+    <h2>Pick tracker: latest 20 rows</h2>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Date</th><th class="l">Verdict</th><th class="l">Ticker</th><th>Entry</th><th>SL</th><th>Target</th><th class="l">Status</th><th>P&amp;L</th></tr></thead>
+      <tbody id="tracker"></tbody>
+    </table></div>
+  </section>
+
+  <footer class="note">
+    <div>Updated: <span id="updated">—</span></div>
+    <details><summary>Data sources and notes</summary><p id="notes"></p></details>
+    <p>Research output from a rules-based screen, not investment advice. No orders are placed by this system.</p>
+  </footer>
+</main>
+
+<script src="data.js"></script>
+<script>
+(function () {
+  const $ = (id) => document.getElementById(id);
+  const blank = (v) => v === null || v === undefined || v === '';
+  const num = (v, dp = 0) => blank(v) || !isFinite(Number(v)) ? (blank(v) ? '—' : String(v))
+    : Number(v).toLocaleString('en-IN', { minimumFractionDigits: dp, maximumFractionDigits: dp });
+  const rs = (v) => blank(v) ? '—' : '₹' + num(v, 2);
+  const signed = (v) => blank(v) ? '—' : (Number(v) > 0 ? '+' : '') + Number(v).toFixed(2);
+  const tagClass = (t) => { t = String(t || '').toLowerCase(); return t.startsWith('bull') ? 'bull' : t.startsWith('bear') ? 'bear' : 'neu'; };
+  const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = text; return e; };
+
+  function render(d) {
+    const t = d.today || {};
+    const v = String(t.verdict || '').toUpperCase();
+    $('verdict').textContent = v === 'TRADE' ? 'TRADE TODAY' : v === 'NO TRADE' ? 'DO NOT TRADE TODAY' : (v || 'PENDING');
+    $('verdict').className = 'badge ' + (v === 'TRADE' ? 'trade' : v === 'NO TRADE' ? 'notrade' : '');
+    $('takeaway').textContent = v === 'TRADE' ? `Conditions cleared the 65-point gate for ${t.date}: selective NIFTY 100 setups are in play.`
+      : v === 'NO TRADE' ? `Conviction is below the gate for ${t.date}: no fresh trades.` : 'Waiting for the first pre-market run.';
+    $('date').textContent = t.date || '—';
+    $('score').textContent = num(t.score);
+    $('sup').textContent = num(t.nifty_support);
+    $('res').textContent = num(t.nifty_resistance);
+    $('dma20').textContent = num(t.nifty_20dma);
+    $('why').textContent = t.justification || '';
+    $('eventbox').hidden = !t.event_warning;
+    $('event').textContent = t.event_warning || '';
+    $('updated').textContent = t.updated_at || '—';
+    $('notes').textContent = t.data_notes || '';
+
+    const g = $('indicators'); g.replaceChildren();
+    (d.indicators || []).forEach((r) => {
+      const c = el('div', 'card ind');
+      const top = el('div', 'ind-top'); top.append(el('span', '', r.indicator), el('span', 'pts', `${blank(r.points) ? '—' : r.points} / ${r.max}`));
+      const m = el('div', 'meter'); const bar = el('i');
+      bar.style.width = Math.max(0, Math.min(1, (Number(r.points) || 0) / (Number(r.max) || 1))) * 100 + '%';
+      bar.style.background = `var(--${tagClass(r.tag) === 'bull' ? 'ok' : tagClass(r.tag) === 'bear' ? 'bad' : 'warn'})`;
+      m.append(bar);
+      c.append(top, m, el('div', 'reading', r.reading || 'Awaiting run'), el('div', 'tag ' + tagClass(r.tag), r.tag || '—'));
+      g.append(c);
+    });
+
+    const s = $('sectors'); s.replaceChildren();
+    const sec = d.sectors || [];
+    if (!sec.length) { const tr = el('tr'); const td = el('td', 'empty', 'No sector scan today.'); td.colSpan = 8; tr.append(td); s.append(tr); }
+    sec.forEach((r) => {
+      const tr = el('tr');
+      tr.append(el('td', '', r.sector));
+      ['rel_1d', 'rel_1w', 'rel_1m', 'rel_1y'].forEach((k) => tr.append(el('td', blank(r[k]) ? '' : (Number(r[k]) >= 0 ? 'pos' : 'neg'), signed(r[k]))));
+      tr.append(el('td', '', blank(r.breadth_pct) ? '—' : num(r.breadth_pct) + '%'), el('td', 'l', r.phase || ''), el('td', 'l', r.selected ? 'Yes' : ''));
+      s.append(tr);
+    });
+
+    const p = $('picks'); p.replaceChildren();
+    const picks = d.picks || [];
+    if (!picks.length) p.append(el('p', 'empty', 'No picks today.'));
+    picks.forEach((r) => {
+      const c = el('div', 'card');
+      const dl = el('dl');
+      [['Entry zone', rs(r.entry_low) + ' – ' + rs(r.entry_high)], ['Stop-loss', rs(r.stop_loss)], ['Target', rs(r.target)],
+       ['R:R', blank(r.rr) ? '—' : '1:' + num(r.rr, 1)], ['RVOL', blank(r.rvol) ? '—' : num(r.rvol, 1) + 'x']]
+        .forEach(([k, val]) => dl.append(el('dt', '', k), el('dd', '', val)));
+      c.append(el('div', 'pick-name', r.ticker), el('div', 'note', [r.sector, r.setup].filter(Boolean).join(' · ')), dl, el('p', 'reading', r.justification || ''));
+      p.append(c);
+    });
+
+    const hb = $('history'); hb.replaceChildren();
+    const hist = (d.history || []).slice().reverse();
+    if (!hist.length) { const tr = el('tr'); const td = el('td', 'empty', 'No days logged yet.'); td.colSpan = 15; tr.append(td); hb.append(tr); }
+    const hk = [['structure', 20], ['vix', 15], ['fii_dii', 25], ['ad', 8], ['pcr', 6], ['mmi', 6], ['crude', 6], ['dxy_inr', 8], ['events', 6]];
+    hist.forEach((r) => {
+      const tr = el('tr'); const v = String(r.verdict || '').toUpperCase();
+      tr.append(el('td', '', r.date), el('td', '', num(r.score)), el('td', 'l ' + (v === 'TRADE' ? 'pos' : v === 'NO TRADE' ? 'neg' : ''), v), el('td', '', num(r.nifty_close)));
+      hk.forEach(([k, mx]) => { const n = r.points ? r.points[k] : null; tr.append(el('td', blank(n) ? '' : (Number(n) >= mx ? 'pos' : Number(n) === 0 ? 'neg' : ''), blank(n) ? '—' : String(n))); });
+      tr.append(el('td', '', num(r.picks)), el('td', 'l', r.reason || ''));
+      hb.append(tr);
+    });
+
+    const tb = $('tracker'); tb.replaceChildren();
+    const rows = (d.tracker || []).slice(-20).reverse();
+    if (!rows.length) { const tr = el('tr'); const td = el('td', 'empty', 'No rows logged yet.'); td.colSpan = 8; tr.append(td); tb.append(tr); }
+    rows.forEach((r) => {
+      const tr = el('tr');
+      const pl = r.pnl_pct;
+      tr.append(el('td', '', r.date), el('td', 'l', r.verdict || ''), el('td', 'l', r.ticker || '—'),
+        el('td', '', rs(r.entry)), el('td', '', rs(r.stop_loss)), el('td', '', rs(r.target)), el('td', 'l', r.status || ''),
+        el('td', blank(pl) ? '' : (Number(pl) >= 0 ? 'pos' : 'neg'), blank(pl) ? '—' : (Number(pl) * 100).toFixed(2) + '%'));
+      tb.append(tr);
+    });
+  }
+
+  if (window.TRADE_GATE_DATA) render(window.TRADE_GATE_DATA);
+  else { $('takeaway').className = 'sub error'; $('takeaway').textContent = 'Could not load data.js. Keep it in the same folder as index.html.'; }
+})();
+</script>
+</body>
+</html>
