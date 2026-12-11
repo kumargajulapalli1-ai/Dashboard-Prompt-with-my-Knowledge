@@ -54,6 +54,13 @@
   dt { color: var(--muted); } dd { margin: 0; text-align: right; }
   .empty { color: var(--muted); }
   .error { color: var(--bad); }
+  .st { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 12px; font-weight: 600; border: 1px solid var(--line); }
+  .st.ok { color: var(--ok); border-color: var(--ok); background: color-mix(in srgb, var(--ok) 12%, transparent); }
+  .st.bad { color: var(--bad); border-color: var(--bad); background: color-mix(in srgb, var(--bad) 10%, transparent); }
+  .st.wait { color: var(--warn); border-color: var(--warn); background: color-mix(in srgb, var(--warn) 10%, transparent); }
+  .risk { display: flex; flex-wrap: wrap; gap: 24px; }
+  .risk b { display: block; font-size: 18px; font-variant-numeric: tabular-nums; }
+  td.wraptd { white-space: normal; min-width: 240px; text-align: left; }
   details { margin-top: 6px; } summary { cursor: pointer; color: var(--muted); font-size: 13px; }
 </style>
 </head>
@@ -103,8 +110,32 @@
   </section>
 
   <section>
-    <h2>NIFTY 100 trade cards</h2>
+    <h2>Today's picks</h2>
+    <p class="note">Intraday picks confirmed at 9:45 and positional picks from the 3 PM scan.</p>
     <div class="picks" id="picks"></div>
+  </section>
+
+  <section class="card">
+    <h2>Risk settings</h2>
+    <div class="risk" id="risk"></div>
+  </section>
+
+  <section>
+    <h2>Stock watchlist <span class="note" id="wl-date"></span></h2>
+    <p class="note">Built at 8:40 on TRADE days from NIFTY 100 + Midcap 150 stocks in the chosen sectors. Checked at 9:45: a stock is confirmed only if it trades above its buy-above level on strong volume.</p>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Ticker</th><th class="l">Sector</th><th class="l">Setup</th><th>Buy above</th><th>SL</th><th>Target</th><th>R:R</th><th>Qty</th><th>Capital</th><th class="l">Status</th><th>9:45 price</th><th>RVOL</th><th class="l">Notes</th></tr></thead>
+      <tbody id="watchlist"></tbody>
+    </table></div>
+  </section>
+
+  <section>
+    <h2>Positional picks, 3 PM scan <span class="note" id="pos-date"></span></h2>
+    <p class="note">2–10 day holds: closing near the day's high, above the 20/50/200 EMA, with at least 4% upside. Skipped when India VIX is above 16.</p>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Ticker</th><th class="l">Sector</th><th>Entry</th><th>SL</th><th>Target</th><th>Upside</th><th>R:R</th><th>Qty</th><th>Capital</th><th>Close range</th><th>Volume</th><th class="l">Delivery / OI</th><th class="l">Status</th><th class="l">Notes</th></tr></thead>
+      <tbody id="positional"></tbody>
+    </table></div>
   </section>
 
   <section>
@@ -196,6 +227,34 @@
       c.append(el('div', 'pick-name', r.ticker), el('div', 'note', [r.sector, r.setup].filter(Boolean).join(' · ')), dl, el('p', 'reading', r.justification || ''));
       p.append(c);
     });
+
+    const pill = (txt) => { const u = String(txt || '').toUpperCase(); return el('span', 'st ' + (u.startsWith('CONFIRMED') || u === 'PICK' || u === 'OPEN' || u === 'NORMAL' ? 'ok' : (u === 'WATCH' || u.startsWith('LATE') || u.startsWith('HALF') ? 'wait' : 'bad')), txt || '—'); };
+    const fill = (id, span, empty, list, cols) => {
+      const b = $(id); b.replaceChildren();
+      if (!list.length) { const tr = el('tr'); const td = el('td', 'empty l', empty); td.colSpan = span; tr.append(td); b.append(tr); return; }
+      list.forEach((r) => { const tr = el('tr'); cols.forEach(([fn, cls]) => { const v = fn(r); const td = el('td', cls || ''); if (v instanceof Node) td.append(v); else td.textContent = v; tr.append(td); }); b.append(tr); });
+    };
+    const pct = (v) => blank(v) ? '—' : (Number(v) * 100).toFixed(0) + '%';
+    const st = d.settings || {};
+    const rk = $('risk'); rk.replaceChildren();
+    [['Capital', blank(st.capital) ? '—' : '₹' + num(st.capital)], ['Risk per trade', (blank(st.risk_per_trade) ? '—' : '₹' + num(st.risk_per_trade)) + ' (' + pct(st.risk_pct) + ')'],
+     ['Max in one stock', pct(st.max_position_pct)], ['Max overnight', pct(st.max_overnight_pct)]].forEach(([k, val]) => { const dv = el('div'); dv.append(el('span', 'note', k), el('b', '', val)); rk.append(dv); });
+    { const dv = el('div'); const b = el('b'); b.append(pill(st.risk_state || '—')); dv.append(el('span', 'note', 'Risk state'), b); rk.append(dv); }
+
+    const wl = d.watchlist || [];
+    $('wl-date').textContent = wl.length && wl[0].date ? '· ' + wl[0].date : '';
+    fill('watchlist', 13, 'No watchlist yet. The 8:40 run builds one on TRADE days.', wl, [
+      [(r) => r.ticker || '—'], [(r) => r.sector || '', 'l'], [(r) => r.setup || '', 'l'], [(r) => rs(r.buy_above)], [(r) => rs(r.stop_loss)], [(r) => rs(r.target)],
+      [(r) => blank(r.rr) ? '—' : '1:' + num(r.rr, 1)], [(r) => num(r.qty)], [(r) => blank(r.capital) ? '—' : '₹' + num(r.capital)], [(r) => pill(r.status), 'l'],
+      [(r) => rs(r.price_945)], [(r) => blank(r.rvol) ? '—' : num(r.rvol, 1) + 'x'], [(r) => r.notes || '', 'wraptd']]);
+
+    const ps = d.positional || [];
+    $('pos-date').textContent = ps.length && ps[0].date ? '· ' + ps[0].date : '';
+    fill('positional', 14, 'No positional scan yet. The 3 PM run adds picks on TRADE days.', ps, [
+      [(r) => r.ticker || '—'], [(r) => r.sector || '', 'l'], [(r) => rs(r.entry)], [(r) => rs(r.stop_loss)], [(r) => rs(r.target)],
+      [(r) => blank(r.upside_pct) ? '—' : num(r.upside_pct, 1) + '%'], [(r) => blank(r.rr) ? '—' : '1:' + num(r.rr, 1)], [(r) => num(r.qty)],
+      [(r) => blank(r.capital) ? '—' : '₹' + num(r.capital)], [(r) => blank(r.close_range_pct) ? '—' : num(r.close_range_pct) + '%'],
+      [(r) => blank(r.vol_vs_avg) ? '—' : num(r.vol_vs_avg, 1) + 'x'], [(r) => r.delivery_oi || '—', 'l'], [(r) => pill(r.status), 'l'], [(r) => r.notes || '', 'wraptd']]);
 
     const hb = $('history'); hb.replaceChildren();
     const hist = (d.history || []).slice().reverse();
