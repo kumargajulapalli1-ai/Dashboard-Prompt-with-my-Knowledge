@@ -433,6 +433,26 @@ window.TRADE_GATE_DATA = {
       "status": "PICK",
       "scanned_at": "15:00",
       "notes": "Above its prior 10-day high 1,462.7 after a 5.8% range; above VWAP 1,449 and its 20/50/200 EMAs. Exit by the 10th session if neither level is hit. First scan, run by hand."
+    },
+    {
+      "date": "2026-12-11",
+      "sector": null,
+      "ticker": "-",
+      "index": null,
+      "entry": null,
+      "stop_loss": null,
+      "target": null,
+      "upside_pct": null,
+      "rr": null,
+      "atr": null,
+      "qty": null,
+      "capital": null,
+      "close_range_pct": null,
+      "vol_vs_avg": null,
+      "delivery_oi": null,
+      "status": "SKIPPED",
+      "scanned_at": "15:35",
+      "notes": "Run started after 15:25; too late to enter before the close"
     }
   ]
 };
