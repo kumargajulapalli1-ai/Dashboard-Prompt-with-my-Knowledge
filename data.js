@@ -425,11 +425,11 @@ window.TRADE_GATE_DATA = {
       "capital": 58724,
       "rel_1m": 0.0,
       "rel_1w": 5.0,
-      "status": "WATCH",
+      "status": "EXPIRED",
       "price_945": null,
       "rvol": null,
-      "checked_at": null,
-      "notes": "Rel 1M only just above zero (rounds to 0.0); 3.0 ATR above its 20-DMA, at the stretch limit. Not on the 16-Dec ASM/GSM lists; board-meeting and 18-Dec F&O ban exclusions unchecked."
+      "checked_at": "15:53",
+      "notes": "Rel 1M only just above zero (rounds to 0.0); 3.0 ATR above its 20-DMA, at the stretch limit. Not on the 16-Dec ASM/GSM lists; board-meeting and 18-Dec F&O ban exclusions unchecked. Run started after 10:30; breakout window closed."
     },
     {
       "date": "2026-12-18",
@@ -446,11 +446,11 @@ window.TRADE_GATE_DATA = {
       "capital": 57465,
       "rel_1m": 2.0,
       "rel_1w": 1.8,
-      "status": "WATCH",
+      "status": "EXPIRED",
       "price_945": null,
       "rvol": null,
-      "checked_at": null,
-      "notes": "Midcap; closed just under its 20-day high. Not on the 16-Dec ASM/GSM lists; board-meeting and 18-Dec F&O ban exclusions unchecked."
+      "checked_at": "15:53",
+      "notes": "Midcap; closed just under its 20-day high. Not on the 16-Dec ASM/GSM lists; board-meeting and 18-Dec F&O ban exclusions unchecked. Run started after 10:30; breakout window closed."
     },
     {
       "date": "2026-12-18",
@@ -467,11 +467,11 @@ window.TRADE_GATE_DATA = {
       "capital": 57176,
       "rel_1m": 3.1,
       "rel_1w": 1.2,
-      "status": "WATCH",
+      "status": "EXPIRED",
       "price_945": null,
       "rvol": null,
-      "checked_at": null,
-      "notes": "Not on the 16-Dec ASM/GSM lists; board-meeting and 18-Dec F&O ban exclusions unchecked."
+      "checked_at": "15:53",
+      "notes": "Not on the 16-Dec ASM/GSM lists; board-meeting and 18-Dec F&O ban exclusions unchecked. Run started after 10:30; breakout window closed."
     },
     {
       "date": "2026-12-18",
@@ -488,11 +488,11 @@ window.TRADE_GATE_DATA = {
       "capital": 34834,
       "rel_1m": 1.2,
       "rel_1w": 0.9,
-      "status": "WATCH",
+      "status": "EXPIRED",
       "price_945": null,
       "rvol": null,
-      "checked_at": null,
-      "notes": "Midcap; target capped at the 20-day high 2,564.7. Not on the 16-Dec ASM/GSM lists; board-meeting and 18-Dec F&O ban exclusions unchecked."
+      "checked_at": "15:53",
+      "notes": "Midcap; target capped at the 20-day high 2,564.7. Not on the 16-Dec ASM/GSM lists; board-meeting and 18-Dec F&O ban exclusions unchecked. Run started after 10:30; breakout window closed."
     },
     {
       "date": "2026-12-18",
@@ -509,11 +509,11 @@ window.TRADE_GATE_DATA = {
       "capital": 0,
       "rel_1m": 15.7,
       "rel_1w": 1.3,
-      "status": "WATCH",
+      "status": "EXPIRED",
       "price_945": null,
       "rvol": null,
-      "checked_at": null,
-      "notes": "Too costly for capital: one share risks ₹2,204, above the ₹2,000 limit. Not on the 16-Dec ASM/GSM lists; board-meeting and 18-Dec F&O ban exclusions unchecked."
+      "checked_at": "15:53",
+      "notes": "Too costly for capital: one share risks ₹2,204, above the ₹2,000 limit. Not on the 16-Dec ASM/GSM lists; board-meeting and 18-Dec F&O ban exclusions unchecked. Run started after 10:30; breakout window closed."
     },
     {
       "date": "2026-12-18",
@@ -530,11 +530,11 @@ window.TRADE_GATE_DATA = {
       "capital": 59734,
       "rel_1m": 4.3,
       "rel_1w": 0.6,
-      "status": "WATCH",
+      "status": "EXPIRED",
       "price_945": null,
       "rvol": null,
-      "checked_at": null,
-      "notes": "Not on the 16-Dec ASM/GSM lists; board-meeting and 18-Dec F&O ban exclusions unchecked."
+      "checked_at": "15:53",
+      "notes": "Not on the 16-Dec ASM/GSM lists; board-meeting and 18-Dec F&O ban exclusions unchecked. Run started after 10:30; breakout window closed."
     },
     {
       "date": "2026-12-18",
@@ -551,11 +551,11 @@ window.TRADE_GATE_DATA = {
       "capital": 53604,
       "rel_1m": 0.3,
       "rel_1w": 1.8,
-      "status": "WATCH",
+      "status": "EXPIRED",
       "price_945": null,
       "rvol": null,
-      "checked_at": null,
-      "notes": "Not on the 16-Dec ASM/GSM lists; board-meeting and 18-Dec F&O ban exclusions unchecked."
+      "checked_at": "15:53",
+      "notes": "Not on the 16-Dec ASM/GSM lists; board-meeting and 18-Dec F&O ban exclusions unchecked. Run started after 10:30; breakout window closed."
     }
   ],
   "positional": [
