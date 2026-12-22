@@ -533,7 +533,7 @@ window.TRADE_GATE_DATA = {
  ],
  "positional": [
   {
-   "date": "2026-12-18",
+   "date": "2026-12-22",
    "sector": null,
    "ticker": "-",
    "index": null,
@@ -549,8 +549,8 @@ window.TRADE_GATE_DATA = {
    "vol_vs_avg": null,
    "delivery_oi": null,
    "status": "SKIPPED",
-   "scanned_at": "15:53",
-   "notes": "Run started after 15:25; too late to enter before the close"
+   "scanned_at": "15:52",
+   "notes": "Run started after 15:25; too late to enter before the close (scheduled 14:35 run fired at 15:51 IST). Today was also a NO TRADE day (score 39)."
   }
  ]
 };
