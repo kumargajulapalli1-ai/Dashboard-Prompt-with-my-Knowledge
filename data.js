@@ -1,25 +1,25 @@
 // Updated by the daily trade-gate run. Loaded by index.html.
 window.TRADE_GATE_DATA = {
  "today": {
-  "date": "Tue, 22-Dec-2026",
-  "score": 39,
+  "date": "Wed, 23-Dec-2026",
+  "score": 53,
   "verdict": "NO TRADE",
-  "justification": "Score 39/100 is far below the 65 gate: FIIs sold ₹9,430 cr on Monday with DIIs absorbing only ₹7,655 cr and index-futures longs near 24%, breadth collapsed (A/D 0.48), Brent is up 6.9% in five sessions, and today is Nifty weekly expiry.",
-  "nifty_spot": 25563,
-  "nifty_support": 25500,
+  "justification": "Score 53/100 is below the 65 gate: breadth collapsed again (A/D 0.39) as Nifty fell for a second day below its 20-DMA, Brent is up 9.5% in five sessions on Gulf tanker attacks, and the dollar, US 10Y and USD/INR all moved against India.",
+  "nifty_spot": 25465,
+  "nifty_support": 25000,
   "nifty_resistance": 26000,
-  "nifty_20dma": 25782,
-  "nifty_50dma": 24618,
-  "nifty_200dma": 24011,
-  "event_warning": "Nifty weekly expiry today (Tue 22 Dec; 22-Dec contract confirmed on Kite). Iran/Hormuz tanker attacks keep Brent above $90. NSE closed Fri 25 Dec (Christmas).",
-  "data_notes": "Kite connected (session authenticated 08:12). Official closes from Kite quote: Nifty 25,562.55 (-0.65%), India VIX 13.62 (+1.7%). DMAs from 219 Kite daily closes (20D 25,781.7, 50D 24,618.3, 200D 24,010.5). Option chain: Kite NIFTY 22-Dec weekly, OI via quote on strikes 23,500-27,500 (81 of 118 strikes; far strikes excluded): PCR 0.57, CE wall 26,000, highest put OI 25,500. FII/DII cash: Quantsapp/DSIJ/Squawk (21 Dec FII -9,429.67, DII +7,654.64; 5-day FII -779, DII +5,952). No block deal reported, so no adjustment. FII index-futures long ~24% DERIVED from Quantsapp net -1.00 L and total OI 1.90 L (not published directly). A/D: Angel One (1,183 up / 2,472 down). MMI 42.25: Tickertape (page 'updated 19 hours ago'). Brent: 21 Dec settle $90.61 (globaloilshock) vs 14 Dec $84.78 (Nation Thailand) = +6.88%. DXY: 105.92 on 14 Dec (BabyPips) vs 106.22 at 07:00 IST 22 Dec (DSIJ) - 21-Dec close not found, pre-market value used. US10Y 4.85% -> 5.02%. USD/INR 92.36 (DSIJ); 14-Dec value not found, but 11 Dec 92.75 and 18 Dec 92.30 show the rupee steady/stronger, so not scored weaker. GIFT Nifty 25,630-25,637 (+0.27% vs Nifty close) at 06:43-07:02 IST: no gap-down shock. Score is NO TRADE even with every unscored pillar at maximum (max possible 59). Step 0: no OPEN Tracker rows; all past Watchlist rows already have T:U. Risk state NORMAL (1 closed pick with Qty: AXISBANK SL HIT on 18 Dec; no closes this week). Watchlist and sector ranking skipped (NO TRADE).",
-  "updated_at": "22-Dec-2026 08:45 IST (Scheduled 08:40 IST)"
+  "nifty_20dma": 25787,
+  "nifty_50dma": 24677,
+  "nifty_200dma": 24012,
+  "event_warning": "No gate event within 24 hours. Watch: US November PCE due Wed 23 Dec (US time); NSE closed Fri 25 Dec (Christmas); Nifty monthly expiry Tue 29 Dec. Brent ~$91 on Gulf tanker attacks.",
+  "data_notes": "Cloud run via Kite MCP connector (session authenticated). Official closes from Kite quote: Nifty 25,465.20 (-0.38%), India VIX 13.38 (-1.8%). DMAs from 303 Kite daily closes (20D 25,787.4, 50D 24,677.2, 200D 24,012.0). Option chain: Kite NIFTY 29-Dec monthly (nearest), OI via quote on strikes 23,500-27,500: PCR 0.73, CE wall 26,000 (+2.1%), highest put OI below spot 25,000. FII/DII cash: Quantsapp + DSIJ (22 Dec FII -2,534.31, DII +3,331.44; 5-day FII -4,381 raw, DII +11,760). Block deal: GQG sold ~Rs 6,702 cr of Adani Enterprises on 21 Dec (DSIJ), more than half of that day's FII selling (-9,430), so 21 Dec adjusted to -2,728 and 5-day FII to +2,321; the 22 Dec run had not applied this. FII index-futures long ~23% DERIVED from Quantsapp net -1.05 L and total OI 1.97 L (not published directly). A/D: DSIJ closing bell (1,032 up / 2,632 down). MMI 42.25: Tickertape page 'updated 19 hours ago', same value as yesterday, possibly stale. Brent: ~$91.06 (DSIJ pre-market 07:01 IST) vs 15 Dec settle $83.17 (DTN) = +9.49%; sources disagree on Monday's daily move. DXY 106.11 (22 Dec) vs 105.78 (15 Dec), US10Y 5.02% vs 4.835% (BabyPips). USD/INR 92.79 (22 Dec, Upstox) vs 92.00 (15 Dec, Sen Times) = +0.86%. GIFT Nifty 25,495-25,508 (flat to +0.17%) at ~07:00 IST: no gap-down shock. Events: US PCE 23 Dec is not a gate event; no CPI/FOMC/RBI/Budget/expiry within 24h. Step 0: no OPEN Tracker rows; all past Watchlist rows already have T:U. Risk state NORMAL (only closed pick with Qty: AXISBANK SL HIT 18 Dec; no closes this week). Sector ranking and watchlist skipped (NO TRADE).",
+  "updated_at": "23-Dec-2026 08:47 IST (Scheduled 08:40 IST)"
  },
  "indicators": [
   {
    "pillar": "A",
    "indicator": "Nifty Structure",
-   "reading": "25,563 (21-Dec) · below 20D 25,782, above 50D 24,618 (200D 24,011) · CE wall 26,000 (+1.7%) · PE support 25,500",
+   "reading": "25,465 (22-Dec) · below 20D 25,787, above 50D 24,677 (200D 24,012) · CE wall 26,000 (+2.1%) · PE support 25,000",
    "points": 10,
    "max": 20,
    "tag": "Neutral"
@@ -27,7 +27,7 @@ window.TRADE_GATE_DATA = {
   {
    "pillar": "A",
    "indicator": "India VIX",
-   "reading": "13.62 (21-Dec) · +1.7% on the day · below 15",
+   "reading": "13.38 (22-Dec) · −1.8% on the day · below 15",
    "points": 15,
    "max": 15,
    "tag": "Bullish"
@@ -35,15 +35,15 @@ window.TRADE_GATE_DATA = {
   {
    "pillar": "B",
    "indicator": "FII/DII Flows & Futures",
-   "reading": "FII −₹9,430 cr (21 Dec), 5-day −₹779 cr · DII +₹7,655 cr (5-day +₹5,952 cr): last session not fully absorbed · FII index-futures long ~24% (derived) · no block deal reported",
-   "points": 0,
+   "reading": "FII −₹2,534 cr (22 Dec); 5-day −₹4,381 cr raw, +₹2,321 cr ex-GQG ₹6,702 cr Adani Ent block sale (21 Dec) · DII +₹3,331 cr (5-day +₹11,760 cr): absorbed · FII index-futures long ~23% (derived), slipping",
+   "points": 12,
    "max": 25,
-   "tag": "Bearish"
+   "tag": "Neutral"
   },
   {
    "pillar": "C",
    "indicator": "Advance-Decline",
-   "reading": "NSE 1,183 up / 2,472 down (0.48) · Nifty −0.65%",
+   "reading": "NSE 1,032 up / 2,632 down (0.39) · Nifty −0.38%",
    "points": 0,
    "max": 8,
    "tag": "Bearish"
@@ -51,7 +51,7 @@ window.TRADE_GATE_DATA = {
   {
    "pillar": "C",
    "indicator": "PCR",
-   "reading": "0.57 (22-Dec weekly, Kite OI) · below 0.8, call-heavy",
+   "reading": "0.73 (29-Dec monthly, Kite OI) · below 0.8, call-heavy",
    "points": 4,
    "max": 6,
    "tag": "Neutral"
@@ -59,7 +59,7 @@ window.TRADE_GATE_DATA = {
   {
    "pillar": "C",
    "indicator": "MMI",
-   "reading": "42.25 · fear zone (Tickertape), down from 62.15",
+   "reading": "42.25 · fear zone (Tickertape; possibly not refreshed)",
    "points": 6,
    "max": 6,
    "tag": "Bullish"
@@ -67,7 +67,7 @@ window.TRADE_GATE_DATA = {
   {
    "pillar": "D",
    "indicator": "Crude Oil",
-   "reading": "Brent $90.61 (21 Dec) vs $84.78 (14 Dec), +6.9% over 5 sessions · ~$90.5 Tuesday morning on tanker attacks",
+   "reading": "Brent ~$91.06 vs $83.17 (15 Dec), +9.5% over 5 sessions · Gulf tanker attacks",
    "points": 0,
    "max": 6,
    "tag": "Bearish"
@@ -75,18 +75,18 @@ window.TRADE_GATE_DATA = {
   {
    "pillar": "D",
    "indicator": "DXY / US 10Y / INR",
-   "reading": "DXY ~106.2 vs 105.92 (+0.3%) · US10Y 5.02% vs 4.85% · USD/INR 92.36, steady",
-   "points": 4,
+   "reading": "DXY 106.11 vs 105.78 (+0.3%) · US10Y 5.02% vs 4.84% · USD/INR 92.79 vs 92.00 (+0.9%)",
+   "points": 0,
    "max": 8,
-   "tag": "Neutral"
+   "tag": "Bearish"
   },
   {
    "pillar": "D",
    "indicator": "Event Calendar",
-   "reading": "Nifty weekly expiry today (Tue 22 Dec)",
-   "points": 0,
+   "reading": "No gate event within 24h (US PCE tonight is not on the list)",
+   "points": 6,
    "max": 6,
-   "tag": "Bearish"
+   "tag": "Bullish"
   }
  ],
  "sectors": [],
@@ -251,6 +251,26 @@ window.TRADE_GATE_DATA = {
    "picks": 0,
    "reason": "Far below the gate: FII sold ₹9,430 cr (not absorbed), A/D 0.48, Brent +6.9% in five sessions, weekly expiry today.",
    "run": "Scheduled 08:40 IST"
+  },
+  {
+   "date": "2026-12-23",
+   "score": 53,
+   "verdict": "NO TRADE",
+   "nifty_close": 25465,
+   "points": {
+    "structure": 10,
+    "vix": 15,
+    "fii_dii": 12,
+    "ad": 0,
+    "pcr": 4,
+    "mmi": 6,
+    "crude": 0,
+    "dxy_inr": 0,
+    "events": 6
+   },
+   "picks": 0,
+   "reason": "Below the gate: A/D 0.39, Brent +9.5% in five sessions, dollar/US10Y/rupee all adverse; Nifty under its 20-DMA.",
+   "run": "Scheduled 08:40 IST (cloud)"
   }
  ],
  "tracker": [
@@ -371,6 +391,23 @@ window.TRADE_GATE_DATA = {
    "exit": null,
    "pnl_pct": null,
    "notes": "Score 39/100 is far below the 65 gate: FIIs sold ₹9,430 cr on Monday with DIIs absorbing only ₹7,655 cr and index-futures longs near 24%, breadth collapsed (A/D 0.48), Brent is up 6.9% in five sessions, and today is Nifty weekly expiry.",
+   "qty": null
+  },
+  {
+   "date": "2026-12-23",
+   "score": 53,
+   "verdict": "NO TRADE",
+   "ticker": "-",
+   "sector": "-",
+   "setup": "-",
+   "entry": null,
+   "stop_loss": null,
+   "target": null,
+   "rr": null,
+   "status": "NO TRADE",
+   "exit": null,
+   "pnl_pct": null,
+   "notes": "Score 53/100 is below the 65 gate: breadth collapsed again (A/D 0.39) as Nifty fell for a second day below its 20-DMA, Brent is up 9.5% in five sessions on Gulf tanker attacks, and the dollar, US 10Y and USD/INR all moved against India.",
    "qty": null
   }
  ],
