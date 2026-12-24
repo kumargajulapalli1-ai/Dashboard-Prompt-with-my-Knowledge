@@ -530,6 +530,23 @@ window.TRADE_GATE_DATA = {
    "pnl_pct": null,
    "notes": "Score 53/100 is below the 65 gate: breadth collapsed again (A/D 0.39) as Nifty fell for a second day below its 20-DMA, Brent is up 9.5% in five sessions on Gulf tanker attacks, and the dollar, US 10Y and USD/INR all moved against India.",
    "qty": null
+  },
+  {
+   "date": "2026-12-24",
+   "score": 74,
+   "verdict": "TRADE",
+   "ticker": "-",
+   "sector": "-",
+   "setup": "-",
+   "entry": null,
+   "stop_loss": null,
+   "target": null,
+   "rr": null,
+   "status": "NO TRADE",
+   "exit": null,
+   "pnl_pct": null,
+   "notes": "No watchlist stock confirmed at 9:45.",
+   "qty": null
   }
  ],
  "settings": {
@@ -556,11 +573,11 @@ window.TRADE_GATE_DATA = {
    "capital": 40303,
    "rel_1m": 13.4,
    "rel_1w": 3.8,
-   "status": "WATCH",
-   "price_945": null,
-   "rvol": null,
-   "checked_at": null,
-   "notes": "Midcap; 2.7 ATR above its 20-DMA, near the stretch limit. Listed as a possible F&O ban entrant on 23-Dec (24-Dec ban list not yet confirmed); no results or board meeting found in the next 2 sessions; ASM/GSM unchecked."
+   "status": "NOT CONFIRMED",
+   "price_945": 3322.4,
+   "rvol": 0.4,
+   "checked_at": "09:45",
+   "notes": "Midcap; 2.7 ATR above its 20-DMA, near the stretch limit. Listed as a possible F&O ban entrant on 23-Dec (24-Dec ban list not yet confirmed); no results or board meeting found in the next 2 sessions; ASM/GSM unchecked. 9:45 check: Below buy-above (3322.4 < 3358.6); below VWAP 3333.26; not above prev high 3348; RVOL 0.4x. 24-Dec F&O ban list still unconfirmed at 9:45."
   },
   {
    "date": "2026-12-24",
@@ -577,11 +594,11 @@ window.TRADE_GATE_DATA = {
    "capital": 40613,
    "rel_1m": 9.7,
    "rel_1w": 5.5,
-   "status": "WATCH",
-   "price_945": null,
-   "rvol": null,
-   "checked_at": null,
-   "notes": "Midcap; 2.2 ATR above its 20-DMA. Not on the 23-Dec F&O ban list; no results or board meeting found in the next 2 sessions; ASM/GSM unchecked."
+   "status": "NOT CONFIRMED",
+   "price_945": 2887.3,
+   "rvol": 0.3,
+   "checked_at": "09:45",
+   "notes": "Midcap; 2.2 ATR above its 20-DMA. Not on the 23-Dec F&O ban list; no results or board meeting found in the next 2 sessions; ASM/GSM unchecked. 9:45 check: Below buy-above (2887.3 < 2900.9); not above prev high 2898; RVOL 0.3x."
   },
   {
    "date": "2026-12-24",
@@ -598,11 +615,11 @@ window.TRADE_GATE_DATA = {
    "capital": 67134,
    "rel_1m": 4.0,
    "rel_1w": 1.4,
-   "status": "WATCH",
-   "price_945": null,
-   "rvol": null,
-   "checked_at": null,
-   "notes": "Midcap. Not on the 23-Dec F&O ban list; no results or board meeting found in the next 2 sessions; ASM/GSM unchecked."
+   "status": "NOT CONFIRMED",
+   "price_945": 956.1,
+   "rvol": 0.5,
+   "checked_at": "09:45",
+   "notes": "Midcap. Not on the 23-Dec F&O ban list; no results or board meeting found in the next 2 sessions; ASM/GSM unchecked. 9:45 check: Below buy-above (956.1 < 972.95); not above prev high 960.85; RVOL 0.5x."
   },
   {
    "date": "2026-12-24",
@@ -619,11 +636,11 @@ window.TRADE_GATE_DATA = {
    "capital": 47776,
    "rel_1m": 2.5,
    "rel_1w": 1.6,
-   "status": "WATCH",
-   "price_945": null,
-   "rvol": null,
-   "checked_at": null,
-   "notes": "Midcap; only Bank-sector stock to pass. Listed as a possible F&O ban entrant on 23-Dec (24-Dec ban list not yet confirmed); no results or board meeting found in the next 2 sessions; ASM/GSM unchecked."
+   "status": "NOT CONFIRMED",
+   "price_945": 1004.15,
+   "rvol": 1.1,
+   "checked_at": "09:45",
+   "notes": "Midcap; only Bank-sector stock to pass. Listed as a possible F&O ban entrant on 23-Dec (24-Dec ban list not yet confirmed); no results or board meeting found in the next 2 sessions; ASM/GSM unchecked. 9:45 check: Below buy-above (1004.15 < 1016.5; day high 1015.25 fell just short); below VWAP 1004.57; RVOL 1.1x. 24-Dec F&O ban list still unconfirmed at 9:45."
   },
   {
    "date": "2026-12-24",
@@ -640,11 +657,11 @@ window.TRADE_GATE_DATA = {
    "capital": 59155,
    "rel_1m": 1.8,
    "rel_1w": 0.8,
-   "status": "WATCH",
-   "price_945": null,
-   "rvol": null,
-   "checked_at": null,
-   "notes": "Not on the 23-Dec F&O ban list; no results or board meeting found in the next 2 sessions; ASM/GSM unchecked."
+   "status": "NOT CONFIRMED",
+   "price_945": 1148.6,
+   "rvol": 0.7,
+   "checked_at": "09:45",
+   "notes": "Not on the 23-Dec F&O ban list; no results or board meeting found in the next 2 sessions; ASM/GSM unchecked. 9:45 check: Below buy-above (1148.6 < 1183.1); below VWAP 1150.56; not above prev high 1156.7; RVOL 0.7x."
   },
   {
    "date": "2026-12-24",
@@ -661,11 +678,11 @@ window.TRADE_GATE_DATA = {
    "capital": 72580,
    "rel_1m": 0.4,
    "rel_1w": 2.0,
-   "status": "WATCH",
-   "price_945": null,
-   "rvol": null,
-   "checked_at": null,
-   "notes": "Weak 1M relative strength (+0.4); closed 2.3% below its 20-day high. Not on the 23-Dec F&O ban list; no results or board meeting found in the next 2 sessions; ASM/GSM unchecked."
+   "status": "NOT CONFIRMED",
+   "price_945": 300.75,
+   "rvol": 1.2,
+   "checked_at": "09:45",
+   "notes": "Weak 1M relative strength (+0.4); closed 2.3% below its 20-day high. Not on the 23-Dec F&O ban list; no results or board meeting found in the next 2 sessions; ASM/GSM unchecked. 9:45 check: Below buy-above (300.75 < 311.5); below VWAP 301.46; not above prev high 305.55; RVOL 1.2x."
   }
  ],
  "positional": [
