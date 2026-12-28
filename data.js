@@ -1,25 +1,25 @@
 // Updated by the daily trade-gate run. Loaded by index.html.
 window.TRADE_GATE_DATA = {
  "today": {
-  "date": "Thu, 24-Dec-2026",
-  "score": 74,
-  "verdict": "TRADE",
-  "justification": "Score 74/100 clears the 65 gate: India VIX is low at 13.07, FIIs are net buyers (after the GQG block sale) with index-futures longs rising to 25.6%, and no gate event falls within 24 hours; Brent up 2.6% in five sessions and Nifty still below its 20-DMA are the main drags.",
-  "nifty_spot": 25526,
-  "nifty_support": 25500,
+  "date": "Mon, 28-Dec-2026",
+  "score": 63,
+  "verdict": "NO TRADE",
+  "justification": "Score 63/100 is below the 65 gate: breadth broke down again (A/D 0.72) as Nifty fell 0.96% to close below its 20-DMA, FIIs sold ₹1,855 cr on Thursday while their index-futures longs slipped back to 23.4%, and PCR is call-heavy at 0.62.",
+  "nifty_spot": 25280,
+  "nifty_support": 25000,
   "nifty_resistance": 26000,
-  "nifty_20dma": 25773,
-  "nifty_50dma": 24740,
-  "nifty_200dma": 24015,
-  "event_warning": "No gate event within 24 hours. NSE closed Fri 25 Dec (Christmas); Nifty monthly expiry Tue 29 Dec. Carlsberg India lists today. Brent ~$88 on Iran/Gulf risk; US core PCE firmed to 3.4% y/y and markets price ~83% odds of a January Fed hike.",
-  "data_notes": "Cloud run via Kite MCP connector (session authenticated). Official closes from Kite quote/ltp: Nifty 25,526 (+0.24%), India VIX 13.07 (-2.3%). DMAs from 304 Kite daily closes (20D 25,772.8, 50D 24,740.4, 200D 24,015.3). Option chain: Kite NIFTY 29-Dec monthly (nearest), OI via quote on strikes 23,500-27,500: PCR 0.78, CE wall 26,000 (+1.9%), highest put OI below spot 25,500. FII/DII cash: Tapetide Dec-2026 report + DSIJ pre-market (23 Dec FII +14.33, DII +160.50; 5-day FII -6,351 raw, DII +12,346). Block deal: GQG sold Rs 6,702 cr of Adani Enterprises on 21 Dec (Hans India/Business Today), over half of that day's FII selling (-9,430), so 21 Dec adjusted to -2,728 and 5-day FII to +351; without it FII/DII would score 12 and the day would be NO TRADE (61). FII index-futures long 25.6% (23 Dec) vs 23.4% (22 Dec), Tapetide participant OI. A/D: DSIJ closing bell (1,968 up / 1,662 down). MMI 42.25: Tickertape page 'updated 19 hours ago', same value for three runs, possibly stale. Brent ~$88.45 (DSIJ 07:02 IST) vs 16 Dec settle $86.18 (Marketcalls) = +2.63%. DXY 106.34 (DSIJ) vs 106.35 (16 Dec, Star-Advertiser/Reuters) = -0.01%; US10Y 5.02% vs 4.90% (Marketcalls); USD/INR 92.84 vs 92.09 (Kotak Neo) = +0.81%. GIFT Nifty 25,482 (-0.17%) at 07:01 IST: no gap-down shock. Step 0: no OPEN Tracker rows; all past Watchlist rows already have T:U; risk state NORMAL (no picks closed this week; last 3 closed picks not all SL HIT). Sectors from Kite daily closes vs Nifty; breadth from 77 NIFTY 100 members' 50-DMA (Kite). Watchlist: 42 Universe stocks in Pharma/FMCG/Bank (NIFTY 100 + Midcap 150) screened, 6 passed. Exclusions: F&O ban checked against the 23-Dec list (Upstox; 24-Dec list not yet published, GLENMARK and INDUSINDBK flagged as possible entrants); no results/board meetings found for the next two sessions; ASM/GSM unchecked.",
-  "updated_at": "24-Dec-2026 08:52 IST (Scheduled 08:40 IST)"
+  "nifty_20dma": 25743,
+  "nifty_50dma": 24792,
+  "nifty_200dma": 24019,
+  "event_warning": "No gate event within 24 hours of the open. Nifty monthly expiry Tue 29 Dec (next session); India November IIP out today; Yes Bank board meeting 30 Dec. Brent ~$87.5–90.8 on continued Gulf tanker attacks; US 10Y near 5.0%.",
+  "data_notes": "Cloud run via Kite MCP connector (session status showed the Kite token flagged expired, but quote/ltp/historical/option-chain calls all worked). Last session Thu 24-Dec (NSE shut Fri 25-Dec). Official closes from Kite quote: Nifty 25,280.4 (-0.96%), India VIX 12.66 (-3.1%). DMAs from 327 Kite daily closes (20D 25,742.6, 50D 24,791.6, 200D 24,019.3). Option chain: Kite NIFTY 29-Dec monthly (nearest), OI via quote on strikes 23,000-27,500: PCR 0.62, CE wall 26,000 (+2.8%), highest put OI below spot 25,000. FII/DII cash: Marketcalls weekly roundup + DSIJ pre-market 28 Dec (24 Dec FII -1,855.15, DII +2,211.20); 5-day FII (18-24 Dec) -9,678 raw, -2,976 after removing the GQG Rs 6,702 cr Adani Ent block sale from 21 Dec (same adjustment as the 24-Dec run). FII index-futures long 23.4% (24 Dec) vs 25.6% (23 Dec), Tapetide participant OI. A/D: DSIJ closing bell 24 Dec (1,518 up / 2,100 down = 0.72; Alphave shows 0.33, not used). MMI 42.25: Tickertape page 'updated 19 hours ago', unchanged for five runs, likely stale. Brent: Marketcalls $90.80 week end, +0.87% on the week (DSIJ shows $87.52 at 07:02 IST, likely a different contract month). DXY 106.15 (DSIJ 07:02 IST) vs 106.47 (18 Dec close, BabyPips) = -0.30%; US10Y 5.03% (+5 bp on the week, Marketcalls); USD/INR 92.85, +0.60% on the week. GIFT Nifty 25,429 (+0.59%) at 07:01 IST: no shock. Step 0: no OPEN Tracker rows; risk state NORMAL (no picks closed this week; last 3 closed picks not all SL HIT). Watchlist 24-Dec rows: full-day RVOL and hit-buy-above filled from Kite daily candles. Sectors and watchlist skipped (NO TRADE).",
+  "updated_at": "28-Dec-2026 08:48 IST (Scheduled 08:40 IST)"
  },
  "indicators": [
   {
    "pillar": "A",
    "indicator": "Nifty Structure",
-   "reading": "25,526 (23-Dec) · below 20D 25,773, above 50D 24,740 (200D 24,015) · CE wall 26,000 (+1.9%) · PE support 25,500",
+   "reading": "25,280 (24-Dec) · below 20D 25,743, above 50D 24,792 (200D 24,019) · CE wall 26,000 (+2.8%) · PE support 25,000",
    "points": 10,
    "max": 20,
    "tag": "Neutral"
@@ -27,7 +27,7 @@ window.TRADE_GATE_DATA = {
   {
    "pillar": "A",
    "indicator": "India VIX",
-   "reading": "13.07 (23-Dec) · −2.3% on the day · below 15",
+   "reading": "12.66 (24-Dec) · −3.1% on the day · below 15",
    "points": 15,
    "max": 15,
    "tag": "Bullish"
@@ -35,23 +35,23 @@ window.TRADE_GATE_DATA = {
   {
    "pillar": "B",
    "indicator": "FII/DII Flows & Futures",
-   "reading": "FII +₹14 cr (23 Dec); 5-day −₹6,351 cr raw, +₹351 cr ex-GQG ₹6,702 cr Adani Ent block sale (21 Dec) · DII +₹161 cr (5-day +₹12,346 cr) · FII index-futures long 25.6% vs 23.4%, rising",
-   "points": 25,
+   "reading": "FII −₹1,855 cr (24 Dec); 5-day −₹9,678 cr raw, −₹2,976 cr ex-GQG ₹6,702 cr Adani Ent block sale (21 Dec) · DII +₹2,211 cr · FII index-futures long 23.4% vs 25.6%, falling",
+   "points": 12,
    "max": 25,
-   "tag": "Bullish"
-  },
-  {
-   "pillar": "C",
-   "indicator": "Advance-Decline",
-   "reading": "NSE 1,968 up / 1,662 down (1.18) · Nifty +0.24%",
-   "points": 4,
-   "max": 8,
    "tag": "Neutral"
   },
   {
    "pillar": "C",
+   "indicator": "Advance-Decline",
+   "reading": "NSE 1,518 up / 2,100 down (0.72) · Nifty −0.96%",
+   "points": 0,
+   "max": 8,
+   "tag": "Bearish"
+  },
+  {
+   "pillar": "C",
    "indicator": "PCR",
-   "reading": "0.78 (29-Dec monthly, Kite OI) · just below 0.8, call-heavy",
+   "reading": "0.62 (29-Dec monthly, Kite OI) · call-heavy",
    "points": 4,
    "max": 6,
    "tag": "Neutral"
@@ -59,7 +59,7 @@ window.TRADE_GATE_DATA = {
   {
    "pillar": "C",
    "indicator": "MMI",
-   "reading": "42.25 · fear zone (Tickertape; unchanged three days, possibly stale)",
+   "reading": "42.25 · fear zone (Tickertape; unchanged five runs, likely stale)",
    "points": 6,
    "max": 6,
    "tag": "Bullish"
@@ -67,15 +67,15 @@ window.TRADE_GATE_DATA = {
   {
    "pillar": "D",
    "indicator": "Crude Oil",
-   "reading": "Brent ~$88.45 vs $86.18 (16 Dec), +2.6% over 5 sessions · eased on no immediate US action against Iran",
-   "points": 0,
+   "reading": "Brent $90.80 week end, +0.87% on the week (DSIJ $87.52 at 07:02 IST) · Gulf tanker attacks continue",
+   "points": 6,
    "max": 6,
-   "tag": "Bearish"
+   "tag": "Neutral"
   },
   {
    "pillar": "D",
    "indicator": "DXY / US 10Y / INR",
-   "reading": "DXY 106.34 vs 106.35 (flat) · US10Y 5.02% vs 4.90% (rising) · USD/INR 92.84 vs 92.09 (+0.8%)",
+   "reading": "DXY 106.15 vs 106.47 (−0.3%, falling) · US10Y 5.03% (+5 bp, rising) · USD/INR 92.85 (+0.6%)",
    "points": 4,
    "max": 8,
    "tag": "Neutral"
@@ -83,114 +83,13 @@ window.TRADE_GATE_DATA = {
   {
    "pillar": "D",
    "indicator": "Event Calendar",
-   "reading": "No gate event within 24h (US PCE already out; NSE shut 25 Dec; monthly expiry 29 Dec)",
+   "reading": "No gate event within 24h (monthly expiry Tue 29 Dec; Nov IIP today is not a gate event)",
    "points": 6,
    "max": 6,
    "tag": "Bullish"
   }
  ],
- "sectors": [
-  {
-   "sector": "NIFTY PHARMA",
-   "rel_1d": 0.36,
-   "rel_1w": 3.28,
-   "rel_1m": 11.19,
-   "rel_1y": 41.43,
-   "breadth_pct": 83,
-   "phase": "Leading",
-   "selected": true
-  },
-  {
-   "sector": "NIFTY PSU BANK",
-   "rel_1d": 0.68,
-   "rel_1w": 0.73,
-   "rel_1m": -3.96,
-   "rel_1y": 12.2,
-   "breadth_pct": 60,
-   "phase": "Improving",
-   "selected": false
-  },
-  {
-   "sector": "NIFTY ENERGY",
-   "rel_1d": -0.03,
-   "rel_1w": 0.66,
-   "rel_1m": -1.91,
-   "rel_1y": 6.18,
-   "breadth_pct": 33,
-   "phase": "Improving",
-   "selected": false
-  },
-  {
-   "sector": "NIFTY FMCG",
-   "rel_1d": 0.38,
-   "rel_1w": 0.3,
-   "rel_1m": -0.12,
-   "rel_1y": -9.8,
-   "breadth_pct": 57,
-   "phase": "Improving",
-   "selected": true
-  },
-  {
-   "sector": "NIFTY BANK",
-   "rel_1d": 0.16,
-   "rel_1w": 0.14,
-   "rel_1m": -0.05,
-   "rel_1y": 8.04,
-   "breadth_pct": 100,
-   "phase": "Improving",
-   "selected": true
-  },
-  {
-   "sector": "NIFTY AUTO",
-   "rel_1d": 0.73,
-   "rel_1w": 0,
-   "rel_1m": -1.07,
-   "rel_1y": 5,
-   "breadth_pct": 50,
-   "phase": "Lagging",
-   "selected": false
-  },
-  {
-   "sector": "NIFTY INFRA",
-   "rel_1d": -0.07,
-   "rel_1w": -0.38,
-   "rel_1m": -3.86,
-   "rel_1y": -1.35,
-   "breadth_pct": 61,
-   "phase": "Lagging",
-   "selected": false
-  },
-  {
-   "sector": "NIFTY REALTY",
-   "rel_1d": 0.78,
-   "rel_1w": -1.12,
-   "rel_1m": -1.54,
-   "rel_1y": 8.42,
-   "breadth_pct": 100,
-   "phase": "Lagging",
-   "selected": false
-  },
-  {
-   "sector": "NIFTY IT",
-   "rel_1d": -1.52,
-   "rel_1w": -1.26,
-   "rel_1m": 0.88,
-   "rel_1y": -15.13,
-   "breadth_pct": 33,
-   "phase": "Weakening",
-   "selected": false
-  },
-  {
-   "sector": "NIFTY METAL",
-   "rel_1d": -0.1,
-   "rel_1w": -1.29,
-   "rel_1m": -3.96,
-   "rel_1y": 9.84,
-   "breadth_pct": 25,
-   "phase": "Lagging",
-   "selected": false
-  }
- ],
+ "sectors": [],
  "picks": [],
  "history": [
   {
@@ -392,6 +291,26 @@ window.TRADE_GATE_DATA = {
    "picks": 0,
    "reason": "Gate cleared at 74 on low VIX, FII net buying with rising futures longs and a clear calendar; Brent +2.6% and Nifty under its 20-DMA hold it back.",
    "run": "Scheduled 08:40 IST (cloud)"
+  },
+  {
+   "date": "2026-12-28",
+   "score": 63,
+   "verdict": "NO TRADE",
+   "nifty_close": 25280,
+   "points": {
+    "structure": 10,
+    "vix": 15,
+    "fii_dii": 12,
+    "ad": 0,
+    "pcr": 4,
+    "mmi": 6,
+    "crude": 6,
+    "dxy_inr": 4,
+    "events": 6
+   },
+   "picks": 0,
+   "reason": "Below the gate at 63: A/D 0.72 on a 0.96% Nifty fall, FII selling with futures longs back to 23.4%, PCR 0.62; Nifty under its 20-DMA.",
+   "run": "Scheduled 08:40 IST (cloud)"
   }
  ],
  "tracker": [
@@ -546,6 +465,23 @@ window.TRADE_GATE_DATA = {
    "exit": null,
    "pnl_pct": null,
    "notes": "No watchlist stock confirmed at 9:45.",
+   "qty": null
+  },
+  {
+   "date": "2026-12-28",
+   "score": 63,
+   "verdict": "NO TRADE",
+   "ticker": "-",
+   "sector": "-",
+   "setup": "-",
+   "entry": null,
+   "stop_loss": null,
+   "target": null,
+   "rr": null,
+   "status": "NO TRADE",
+   "exit": null,
+   "pnl_pct": null,
+   "notes": "Score 63/100 is below the 65 gate: breadth broke down again (A/D 0.72) as Nifty fell 0.96% to close below its 20-DMA, FIIs sold ₹1,855 cr on Thursday while their index-futures longs slipped back to 23.4%, and PCR is call-heavy at 0.62.",
    "qty": null
   }
  ],
