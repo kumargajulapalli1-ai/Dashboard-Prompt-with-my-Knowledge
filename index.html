@@ -179,7 +179,7 @@
     const v = String(t.verdict || '').toUpperCase();
     $('verdict').textContent = v === 'TRADE' ? 'TRADE TODAY' : v === 'NO TRADE' ? 'DO NOT TRADE TODAY' : (v || 'PENDING');
     $('verdict').className = 'badge ' + (v === 'TRADE' ? 'trade' : v === 'NO TRADE' ? 'notrade' : '');
-    $('takeaway').textContent = v === 'TRADE' ? `Conditions cleared the 65-point gate for ${t.date}: selective NIFTY 100 setups are in play.`
+    $('takeaway').textContent = v === 'TRADE' ? `Conditions cleared the 65-point gate for ${t.date}: selective setups are in play.`
       : v === 'NO TRADE' ? `Conviction is below the gate for ${t.date}: no fresh trades.` : 'Waiting for the first pre-market run.';
     $('date').textContent = t.date || '—';
     $('score').textContent = num(t.score);
