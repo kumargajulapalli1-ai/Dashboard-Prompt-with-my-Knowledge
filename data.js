@@ -1,25 +1,25 @@
 // Updated by the daily trade-gate run. Loaded by index.html.
 window.TRADE_GATE_DATA = {
  "today": {
-  "date": "Thu, 31-Dec-2026",
+  "date": "Fri, 01-Jan-2027",
   "score": 59,
   "verdict": "NO TRADE",
-  "justification": "Score 59/100 is below the 65 gate: breadth collapsed (A/D 0.32) as Nifty fell 0.78% and stays below its 20-DMA, the dollar, US 10Y and rupee all moved against India over five sessions, and FIIs turned net sellers with index-futures longs stuck near 22%.",
-  "nifty_spot": 25079,
+  "justification": "Score 59/100 is below the 65 gate: Brent jumped 7.1% on 31 Dec as Trump weighs new strikes on Iran (+2.1% over five sessions), the dollar, US 10Y and rupee all moved against India, and FII index-futures longs slipped to 21.2% despite ₹1,493 cr of cash buying.",
+  "nifty_spot": 25310,
   "nifty_support": 24000,
   "nifty_resistance": 25500,
-  "nifty_20dma": 25647,
-  "nifty_50dma": 24931,
-  "nifty_200dma": 24032,
+  "nifty_20dma": 25629,
+  "nifty_50dma": 24980,
+  "nifty_200dma": 24037,
   "event_warning": null,
-  "data_notes": "Cloud run via Kite MCP connector (session authenticated). Last session Wed 30-Dec. Official closes from Kite quote: Nifty 25,078.65 (-0.78%), India VIX 13.39 (+2.2% from 13.10). DMAs from 330 Kite daily closes (20D 25,647.2, 50D 24,931.2, 200D 24,031.8). Option chain: Kite NIFTY 05-Jan-2027 weekly, OI via quote on all 88 strikes 23,350-27,700: PCR 0.53, CE wall within 3% = 25,500 (+1.7%; 26,500 next-largest overall), highest put OI below spot 24,000 (24,500 next). FII/DII cash 30 Dec: FII -369.08 cr, DII +2,479.38 cr (AIR News); 5-day FII (23-30 Dec) +3,819 cr from History + today; no block deal found for 30 Dec; DIIs absorbed. FII index-futures long 21.7% on 30 Dec (Quantsapp; 34,694 long / ~1.25 L short) vs 21.6% 29 Dec, 23.6% 28 Dec, 23.4% 24 Dec -> flat-to-falling -> Neutral. A/D: DSIJ closing bell 30 Dec (899 up / 2,779 down = 0.32). MMI 42.25: Tickertape 'updated 19 hours ago', unchanged eight runs, likely stale. Brent settle ~$85.47 on 30 Dec (Upstox prior close) vs $90.65 on 23 Dec (House of Saud) = -5.7%; ~$86.74 at 07:12 IST 31 Dec. DXY 106.99 (30 Dec, Babypips) vs ~106.16 (22 Dec, FinScans via prior run) = +0.8%, rising; US10Y ~5.07% vs ~5.0% (23-24 Dec), rising; USD/INR 93.67 (30 Dec close, NewsBytes) vs 92.79 (22 Dec) = +0.9%. GIFT Nifty 25,199.5 at 07:17 IST (Upstox), another source says slightly negative: no >1.5% gap. Geopolitics: Iran tanker attacks near Hormuz and a Trump security meeting on resuming combat with Iran noted, not a severe shock yet. Events: none of the rubric events within 24h (next weekly expiry Tue 5-Jan). Step 0: no OPEN Tracker rows; no Watchlist rows awaiting full-day RVOL; risk state NORMAL. Sectors and watchlist skipped (NO TRADE).",
-  "updated_at": "31-Dec-2026 08:47 IST (Scheduled 08:40 IST)"
+  "data_notes": "Cloud run via Kite MCP connector (session status showed kite_session_expired, but ltp/quote/historical/option_chain calls all worked). Last session Thu 31-Dec. Official closes from Kite quote: Nifty 25,309.90 (+0.92%), India VIX 13.37 (-0.1% from 13.39). DMAs from 309 Kite daily closes (20D 25,629.2, 50D 24,979.6, 200D 24,037.0). Option chain: Kite NIFTY 05-Jan-2027 weekly, OI via quote on all 88 strikes 23,350-27,700: PCR 0.77, CE wall within 3% = 25,500 (+0.75%; 26,500 largest overall), highest put OI below spot 24,000 (25,000 next). FII/DII cash 31 Dec: FII +1,492.62 cr, DII +1,282.50 cr (DSIJ pre-market, Tapetide); 5-day FII (24-31 Dec) +5,297 cr; no block deal found. FII index-futures long 21.2% on 31 Dec (Marketcalls: 36,515 long / 1,36,004 short) vs 21.7% 30 Dec -> falling -> Neutral. A/D: DSIJ closing bell 31 Dec (2,420 up / 1,231 down = 1.97). MMI: Tickertape page still shows 42.25 'updated 19 hours ago', unchanged nine runs and its Nifty move does not match recent sessions -> treated as stale/Unavailable (4 pts). Brent: March contract $90.33 on 31 Dec (+7.1% on the day, Trump weighing new Iran strikes; Globaloilshock, BS says $90.51) vs March $88.45 on 23 Dec = +2.1% like-for-like (the Feb contract's $90.65 on 23 Dec would give -0.4%, a roll artefact) -> Bearish. DXY 107.45 on 31 Dec (DSIJ) vs ~106.16 (22 Dec, prior run) = +1.2%, rising; US10Y ~5.21% vs ~5.0% (23-24 Dec), rising (Fed minutes showed support for further hikes); USD/INR 93.45 (31 Dec close, Daily Pioneer) vs 92.79 (22 Dec) = +0.7%. GIFT Nifty 25,207.5 at 07:39 IST (-0.40%, DSIJ), 25,220 (-149) per BS live at ~08:30: no >1.5% gap. US: S&P 500 -0.90%, Dow -0.88% on 31 Dec. Geopolitics: reports that Trump is weighing renewed strikes on Iran after Hormuz ship attacks; not yet a severe shock, watch it. Events: none of the rubric events within 24h (auto sales and GST data today; next weekly expiry Tue 5-Jan). Step 0: no OPEN Tracker rows; no Watchlist rows awaiting full-day RVOL; risk state NORMAL. Sectors and watchlist skipped (NO TRADE).",
+  "updated_at": "01-Jan-2027 08:44 IST (Scheduled 08:40 IST)"
  },
  "indicators": [
   {
    "pillar": "A",
    "indicator": "Nifty Structure",
-   "reading": "25,079 (30-Dec) · below 20D 25,647, above 50D 24,931 (200D 24,032) · CE wall 25,500 (+1.7%) · PE support 24,000",
+   "reading": "25,310 (31-Dec) · below 20D 25,629, above 50D 24,980 (200D 24,037) · CE wall 25,500 (+0.75%) · PE support 24,000",
    "points": 10,
    "max": 20,
    "tag": "Neutral"
@@ -27,7 +27,7 @@ window.TRADE_GATE_DATA = {
   {
    "pillar": "A",
    "indicator": "India VIX",
-   "reading": "13.39 (30-Dec) · +2.2% on the day · below 15",
+   "reading": "13.37 (31-Dec) · −0.1% on the day · below 15",
    "points": 15,
    "max": 15,
    "tag": "Bullish"
@@ -35,7 +35,7 @@ window.TRADE_GATE_DATA = {
   {
    "pillar": "B",
    "indicator": "FII/DII Flows & Futures",
-   "reading": "FII −₹369 cr / DII +₹2,479 cr (30 Dec), absorbed · 5-day FII +₹3,819 cr · no block deal found · FII index-futures long 21.7% (30 Dec) vs 23.4% (24 Dec)",
+   "reading": "FII +₹1,493 cr / DII +₹1,283 cr (31 Dec) · 5-day FII +₹5,297 cr · no block deal found · FII index-futures long 21.2% (31 Dec) vs 21.7% (30 Dec), falling",
    "points": 12,
    "max": 25,
    "tag": "Neutral"
@@ -43,15 +43,15 @@ window.TRADE_GATE_DATA = {
   {
    "pillar": "C",
    "indicator": "Advance-Decline",
-   "reading": "NSE 899 up / 2,779 down (0.32) · Nifty −0.78%",
-   "points": 0,
+   "reading": "NSE 2,420 up / 1,231 down (1.97) · Nifty +0.92%",
+   "points": 8,
    "max": 8,
-   "tag": "Bearish"
+   "tag": "Bullish"
   },
   {
    "pillar": "C",
    "indicator": "PCR",
-   "reading": "0.53 (5-Jan weekly, Kite OI) · call-heavy",
+   "reading": "0.77 (5-Jan weekly, Kite OI) · call-heavy",
    "points": 4,
    "max": 6,
    "tag": "Neutral"
@@ -59,23 +59,23 @@ window.TRADE_GATE_DATA = {
   {
    "pillar": "C",
    "indicator": "MMI",
-   "reading": "42.25 · fear zone (Tickertape; unchanged eight runs, likely stale)",
-   "points": 6,
+   "reading": "Unavailable · Tickertape still shows 42.25, unchanged nine runs (stale)",
+   "points": 4,
    "max": 6,
-   "tag": "Bullish"
+   "tag": "Neutral"
   },
   {
    "pillar": "D",
    "indicator": "Crude Oil",
-   "reading": "Brent ~$85.47 (30-Dec) vs $90.65 (23-Dec), −5.7% · ~$86.7 early 31-Dec",
-   "points": 6,
+   "reading": "Brent Mar $90.33 (31-Dec, +7.1% on Iran strike reports) vs $88.45 (23-Dec), +2.1%",
+   "points": 0,
    "max": 6,
-   "tag": "Bullish"
+   "tag": "Bearish"
   },
   {
    "pillar": "D",
    "indicator": "DXY / US 10Y / INR",
-   "reading": "DXY 106.99 vs ~106.16 (+0.8%, rising) · US10Y ~5.07% (rising) · USD/INR 93.67 vs 92.79 (+0.9%)",
+   "reading": "DXY 107.45 vs ~106.16 (+1.2%, rising) · US10Y ~5.21% (rising) · USD/INR 93.45 vs 92.79 (+0.7%)",
    "points": 0,
    "max": 8,
    "tag": "Bearish"
@@ -371,6 +371,26 @@ window.TRADE_GATE_DATA = {
    "picks": 0,
    "reason": "Below the gate at 59: A/D 0.32 on a 0.78% Nifty fall, Nifty under its 20-DMA, dollar/US10Y/rupee all adverse, FII futures longs near 22%.",
    "run": "Scheduled 08:40 IST (cloud)"
+  },
+  {
+   "date": "2027-01-01",
+   "score": 59,
+   "verdict": "NO TRADE",
+   "nifty_close": 25310,
+   "points": {
+    "structure": 10,
+    "vix": 15,
+    "fii_dii": 12,
+    "ad": 8,
+    "pcr": 4,
+    "mmi": 4,
+    "crude": 0,
+    "dxy_inr": 0,
+    "events": 6
+   },
+   "picks": 0,
+   "reason": "Below the gate at 59: Brent +7.1% on Iran strike reports (+2.1% in five sessions), dollar/US10Y/rupee all adverse, FII futures longs down to 21.2%; Nifty under its 20-DMA.",
+   "run": "Scheduled 08:40 IST (cloud)"
   }
  ],
  "tracker": [
@@ -593,6 +613,23 @@ window.TRADE_GATE_DATA = {
    "exit": null,
    "pnl_pct": null,
    "notes": "Score 59/100 is below the 65 gate: breadth collapsed (A/D 0.32) as Nifty fell 0.78% and stays below its 20-DMA, the dollar, US 10Y and rupee all moved against India over five sessions, and FIIs turned net sellers with index-futures longs stuck near 22%.",
+   "qty": null
+  },
+  {
+   "date": "2027-01-01",
+   "score": 59,
+   "verdict": "NO TRADE",
+   "ticker": "-",
+   "sector": "-",
+   "setup": "-",
+   "entry": null,
+   "stop_loss": null,
+   "target": null,
+   "rr": null,
+   "status": "NO TRADE",
+   "exit": null,
+   "pnl_pct": null,
+   "notes": "Score 59/100 is below the 65 gate: Brent jumped 7.1% on 31 Dec as Trump weighs new strikes on Iran (+2.1% over five sessions), the dollar, US 10Y and rupee all moved against India, and FII index-futures longs slipped to 21.2% despite ₹1,493 cr of cash buying.",
    "qty": null
   }
  ],
